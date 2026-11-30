@@ -93,3 +93,12 @@ def test_prijs_nul_gaat_er_niet_in():
     root, over = plat.maak_plat(ET.fromstring(genest), {})
     assert "BI-1" not in [r.findtext("sku") for r in root.findall("product")]
     assert over == ["BI-1 (prijs 0.00)"]
+
+
+def test_upc_wordt_ean13():
+    assert plat.ean13("838287001096") == "0838287001096"      # Metabolic Maintenance 5-HTP
+    assert plat.ean13("9120001432868") == "9120001432868"     # al EAN-13
+    assert plat.ean13("") == "" and plat.ean13("87313260") == "87313260"
+    genest = GENEST.replace("<barcode>111</barcode>", "<barcode>097467299283</barcode>")
+    root, _ = plat.maak_plat(ET.fromstring(genest), {})
+    assert root.find("product").findtext("barcode") == "0097467299283"

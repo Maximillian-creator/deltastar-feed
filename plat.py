@@ -51,6 +51,16 @@ def lees_niet(pad: str = NIET) -> dict[str, str]:
     return niet
 
 
+def ean13(code: str) -> str:
+    """UPC-A (12 cijfers) als EAN-13: een 0 ervoor, zelfde controlecijfer, zelfde product.
+
+    30-11: Stock Sync controleert de barcode als EAN en draaide alle 134 nieuwe producten met
+    een 12-cijferige UPC terug (aangemaakt 18:51, verwijderd 18:54). De 75 met 13 cijfers of
+    zonder barcode bleven staan. Andere lengtes blijven zoals ze zijn."""
+    code = (code or "").strip()
+    return "0" + code if len(code) == 12 and code.isdigit() else code
+
+
 def _prijs(tekst: str) -> float:
     try:
         return float(tekst)
@@ -75,6 +85,7 @@ def rijen(product: ET.Element) -> list[dict]:
     for v in product.findall("variants/variant"):
         rij = dict(basis)
         rij.update({veld: _tekst(v, veld) for veld in VARIANTVELDEN})
+        rij["barcode"] = ean13(rij["barcode"])
         if rij["option1"] in ("", "Default", "Default Title"):
             rij["option1"] = rij["variant_title"] = "Default Title"
         rij["image"] = _tekst(v, "image") or (fotos[0] if fotos else "")
