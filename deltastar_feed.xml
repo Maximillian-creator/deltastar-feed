@@ -153,7 +153,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>deltastar-tablettendose</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fbc3cae02-7541-476b-327a-08dc4a4ec0d2_2Fhttps_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2.webp?v=1797975964</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fbc3cae02-7541-476b-327a-08dc4a4ec0d2_2Fhttps_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2_a4980729-264a-4077-a3b0-030ec7ce0233.webp?v=1798012369</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -213,7 +213,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>biocidints-30-ml-spray</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fbdfd25bf-d7e8-40a6-5394-08da8f650668_2FBI-W007-1_d08e703a-d9b8-432e-9be9-fec8a67de0e3.webp?v=1797951205</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fbdfd25bf-d7e8-40a6-5394-08da8f650668_2FBI-W007-1_dca90b48-4da6-4c93-b9e9-07656835b955.webp?v=1798020045</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -393,7 +393,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>olivirex-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fc0b5fb4c-51ce-4e31-5397-08da8f650668_2FBI-W002-1_c5c07cde-2250-44c7-90e6-244d068e125e.webp?v=1797950873</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fc0b5fb4c-51ce-4e31-5397-08da8f650668_2FBI-W002-1_15e0c72b-7f0a-4b45-bb8a-992831cb5426.webp?v=1798026157</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -710,10 +710,10 @@
     <tags>vat-liquid</tags>
     <price>61.76</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>liposomal-glutathione-50-ml-liposomal</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F9772fe79-7fec-4def-4e97-08da78a4a19b_2FLipoGlut_ba833fc8-da3b-4c59-a2cb-38d83e70beca.webp?v=1797962562</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F9772fe79-7fec-4def-4e97-08da78a4a19b_2FLipoGlut.webp?v=1798029346</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -813,7 +813,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>dhea-10-mg-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F9be709a1-44c2-40a4-4b8e-08da78a4a19b_2FARG-74780_DHEA_10_mg_-_60_tablets_42d30362-c306-40ae-ad89-b0db8bcada07.webp?v=1797962652</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F9be709a1-44c2-40a4-4b8e-08da78a4a19b_2FARG-74780_DHEA_10_mg_-_60_tablets_ae8eafcc-c625-479f-964d-5114b1838e7d.webp?v=1798021786</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -833,7 +833,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>dhea-5-mg-180-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F0dd18773-393b-489e-a8ce-08dc974308d8_2FDfH-DHE180-200230_DHEA_5_mg_-_180_capsules_32bf5896-9492-47ce-b275-999bc9014083.webp?v=1797952913</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F0dd18773-393b-489e-a8ce-08dc974308d8_2FDfH-DHE180-200230_DHEA_5_mg_-_180_capsules.webp?v=1798026161</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -1713,7 +1713,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>fibrecontrol-200-g-powder-sale</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F2f444695-0efe-4586-42b8-08dee0aadd71_2F330-front_fca57fbd-4398-452f-a2a3-6e6d51ccdf6f.webp?v=1797924091</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F2f444695-0efe-4586-42b8-08dee0aadd71_2F330-front.webp?v=1798028730</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -1733,7 +1733,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>biosleep-peptides-30-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F1c22c31b-c2d6-491b-fd28-08de318dadfb_2FBioSlee_Peptides_1_659c01ca-0208-4e47-b9ce-ad70677c43d0.webp?v=1797758873</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F1c22c31b-c2d6-491b-fd28-08de318dadfb_2FBioSlee_Peptides_1_1d5fe6d1-2a60-4cb8-9cb8-ab91a8909a2b.webp?v=1798029009</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -2053,7 +2053,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>mega-spore-biotic-plus-uk-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F5a6d2a7e-82bb-4542-4f7d-08da78a4a19b_2FMBL-MegaSporeBiotic-PLUS-Bottle-Active-Bacteria-FRONT_21a35bd6-c463-407d-af99-485955019d29.webp?v=1797872184</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F5a6d2a7e-82bb-4542-4f7d-08da78a4a19b_2FMBL-MegaSporeBiotic-PLUS-Bottle-Active-Bacteria-FRONT_c4bb44de-f835-4fd9-b106-3be6bc8163ca.webp?v=1798028321</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -2073,7 +2073,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>mega-spore-biotic-uk-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fb0f98ca4-4b9b-4558-3546-08db0a910fd1_2FMBL-MegaSporeBiotic-Bottle-Active-Bacteria-FRONT_80457937-90e0-4555-8ffb-431126bc56c9.webp?v=1797884649</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fb0f98ca4-4b9b-4558-3546-08db0a910fd1_2FMBL-MegaSporeBiotic-Bottle-Active-Bacteria-FRONT_fb2148fc-5950-47e5-92ca-f8a4bb0ba516.webp?v=1798020225</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -2513,7 +2513,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>b-complex-plus-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fc9c8a833-9b1d-4ffa-4977-08da78a4a19b_2FBCP6UK-1_f9f26c2d-b086-49be-aa79-0e32f570521b.webp?v=1797901884</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fc9c8a833-9b1d-4ffa-4977-08da78a4a19b_2FBCP6UK-1_129e7997-02f4-439f-8d70-9fd8c9d7d33b.webp?v=1798017421</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -2935,7 +2935,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>manganese-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F8207c00d-aaaa-4e23-4f57-08da78a4a19b_2FMN6UK-1.webp?v=1797945995</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F8207c00d-aaaa-4e23-4f57-08da78a4a19b_2FMN6UK-1_2cce644d-0402-4042-be04-f552fca91a59.webp?v=1798012367</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -4395,7 +4395,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>designs-for-sport-creatine-monohydrate-450-g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F185c12c1-7501-4129-3735-08de8e896778_2FCreatineMonohydrate.webp?v=1797759362</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F185c12c1-7501-4129-3735-08de8e896778_2FCreatineMonohydrate_37f87406-2410-4ee5-97dc-0098d82b966b.webp?v=1798017418</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -7425,7 +7425,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>quercetin-plus-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F5a2eea05-9615-4f9d-32ee-08dc4a4ec0d2_2F2563_2564_cde3a935-1fda-4c05-926e-73ab802b9b69.webp?v=1797949700</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F5a2eea05-9615-4f9d-32ee-08dc4a4ec0d2_2F2563_2564_a10c639b-4068-49e2-ae1d-db776be91a08.webp?v=1798018730</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -7565,7 +7565,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>vitamin-b12-herbal-lozenges-30-lozenges</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F16d3a0ce-fd79-4e67-720f-08dc4a6854e9_2F1737_4.webp?v=1797753189</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F16d3a0ce-fd79-4e67-720f-08dc4a6854e9_2F1737_4_b3f883e1-0e4e-4743-82af-cc3b2bfb8b43.webp?v=1798019684</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -7685,7 +7685,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>vitamin-c-1000-mg-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F1f59d665-2d19-474a-71b5-08dc4a6854e9_2F2312_4_70880d9a-a6ff-4b53-bc90-a775278ddbe2.webp?v=1797918212</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F1f59d665-2d19-474a-71b5-08dc4a6854e9_2F2312_4_08e1fe0e-55d7-49fc-94ad-a9860ba175f5.webp?v=1798013931</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -7865,7 +7865,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>ultra-lipoic-mini-tabs-60-mini-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Ffabc60d2-60f3-4b30-32f5-08dc4a4ec0d2_2F5224_4_0922bcec-4eb9-49d9-a29e-2f8c1c05fe2f.webp?v=1797852877</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Ffabc60d2-60f3-4b30-32f5-08dc4a4ec0d2_2F5224_4_353f0015-b6f1-447c-bb7a-3bb8a091a566.webp?v=1798019939</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -7905,7 +7905,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>source-of-life-90-mini-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F296f20f8-fd30-45be-7202-08dc4a6854e9_2F30582_4_a3bc4418-e376-428d-b91c-10ae6a8bc1e7.webp?v=1797876697</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F296f20f8-fd30-45be-7202-08dc4a6854e9_2F30582_4_dbc8bce5-5090-4c3a-9f33-d34730f4c048.webp?v=1798019294</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -8625,10 +8625,10 @@
     <tags>vat-low</tags>
     <price>27.20</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>animal-parade-inner-ear-support-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F4b5f6fd7-4739-4ec7-32ab-08dc4a4ec0d2_2F29949_4_dfff1b17-061d-40e5-89bb-bad84ff909a3.webp?v=1797752320</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F4b5f6fd7-4739-4ec7-32ab-08dc4a4ec0d2_2F29949_4_3d2c9451-3f3f-4551-aae4-14892725f8c1.webp?v=1798019204</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -8740,7 +8740,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>resveratrol-125-mg-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F82695566-1268-4422-7225-08dc4a6854e9_2F7370-01_5de79618-0380-423b-b0c8-a4d02d9deee6.webp?v=1797753868</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F82695566-1268-4422-7225-08dc4a6854e9_2F7370-01_d6723e89-c745-42c9-8975-8726d3c18c4d.webp?v=1798016425</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -8997,10 +8997,10 @@
     <tags>vat-low</tags>
     <price>13.03</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>animal-parade-vitamin-d3-500-iu-90-chewables</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F67017753-b00d-43ec-34e2-08db6c18acca_2F29950.webp?v=1797749565</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F67017753-b00d-43ec-34e2-08db6c18acca_2F29950_41b3ca57-ed7e-4b03-b1fe-872981a17143.webp?v=1798023813</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9037,10 +9037,10 @@
     <tags>vat-low</tags>
     <price>19.02</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>animal-parade-magkidz-171-gr</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F05dd9bfc-84ff-4d9e-34e0-08db6c18acca_2F29943.webp?v=1797751451</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F05dd9bfc-84ff-4d9e-34e0-08db6c18acca_2F29943_82dab185-8dea-4626-8930-bd799bafa62c.webp?v=1798019458</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9200,7 +9200,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>source-of-life-immune-booster-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F2c4c0453-eb91-4eeb-3289-08dc4a4ec0d2_2F3088_c66ef093-6b4f-4e70-b00e-da3143113177.webp?v=1797952768</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F2c4c0453-eb91-4eeb-3289-08dc4a4ec0d2_2F3088.webp?v=1798015748</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9220,7 +9220,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>biorutin-1000-mg-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fd71bb48f-e7c9-4926-3310-08dc4a4ec0d2_2F2561_4_4a46766a-9abd-448e-b93a-23added9e5cc.webp?v=1797754780</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fd71bb48f-e7c9-4926-3310-08dc4a4ec0d2_2F2561_4_3481972c-cf70-442c-a4e8-39e05d3cf845.webp?v=1798019264</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9277,10 +9277,10 @@
     <tags>vat-low</tags>
     <price>40.26</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>mega-stress-complex-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa732c4b3-595c-4d31-7227-08dc4a6854e9_2F1250_1260_1261_538777b4-0fdd-4158-89cb-8732449a37c7.webp?v=1797852808</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa732c4b3-595c-4d31-7227-08dc4a6854e9_2F1250_1260_1261_9905662b-4560-4558-ab2d-b9cbc41e4225.webp?v=1798019174</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9300,7 +9300,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>antarctic-krill-oil-500-mg-60-softgels</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Ffd7afb8f-8eb8-4717-32b5-08dc4a4ec0d2_2F3973_4_d1f89786-537f-4648-9cb5-ffe98641a91d.webp?v=1797753743</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Ffd7afb8f-8eb8-4717-32b5-08dc4a4ec0d2_2F3973_4_70351a37-6891-4423-b214-d1fa892c3488.webp?v=1798030378</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9340,7 +9340,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>power-teen-for-him-60-lozenges</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F805d2ede-36ca-46d4-3312-08dc4a4ec0d2_2F30002_4_a4b54841-8e6f-438d-80d0-681d1a4eb476.webp?v=1797944340</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F805d2ede-36ca-46d4-3312-08dc4a4ec0d2_2F30002_4_2716d665-b2bf-4dde-a37d-c708ae5ed27a.webp?v=1798015696</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9400,7 +9400,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>vitamin-c-micro-crystals-227g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F127ff9a9-166d-418a-3285-08dc4a4ec0d2_2F2210_4_49661693-9b0e-45c0-9e93-90e2ad364d7e.webp?v=1797752600</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F127ff9a9-166d-418a-3285-08dc4a4ec0d2_2F2210_4_174b8816-9996-432d-981c-c97106c97c26.webp?v=1798013661</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9480,7 +9480,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>mens-ultra-hair-plus-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F4b9e426d-c11a-430b-32e5-08dc4a4ec0d2_2F4832_4_89f14e7b-ac22-4722-9fb7-4e399fb80196.webp?v=1797752738</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F4b9e426d-c11a-430b-32e5-08dc4a4ec0d2_2F4832_4_dbc58dec-b9ec-4d96-a323-3dacd4fb2f7b.webp?v=1798015899</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9520,7 +9520,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>ultra-c-2000-mg-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa644d472-a1a4-4f8f-71b2-08dc4a6854e9_2F2220_4_8a9d7e95-3e22-40a3-88a2-820eb3810beb.webp?v=1797859899</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa644d472-a1a4-4f8f-71b2-08dc4a6854e9_2F2220_4_2061556c-7085-4a32-bf24-465c601fb1ae.webp?v=1798023614</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9557,10 +9557,10 @@
     <tags>vat-low</tags>
     <price>15.21</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>acidophilus-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Ff7781c4b-9b14-444d-3277-08dc4a4ec0d2_2F4480_4_8f62905e-aeca-4103-a3a2-3139fa86785d.webp?v=1797751468</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Ff7781c4b-9b14-444d-3277-08dc4a4ec0d2_2F4480_4_3ada98d4-84a0-4d3a-a285-734ab6124c10.webp?v=1798023033</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9580,7 +9580,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>animal-parade-multivitamin-orangengeschmack-180-lozenges</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F97535c2b-86a5-4f94-3322-08dc4a4ec0d2_2F29974_4_0b3b70a3-cd0f-4188-a0d1-07a956f3142c.webp?v=1797755828</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F97535c2b-86a5-4f94-3322-08dc4a4ec0d2_2F29974_4_1b1278a2-b263-4e1c-8bc9-3a11eba359e9.webp?v=1798019819</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9600,7 +9600,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>super-c-complex-500-mg-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F0d217946-4670-4d73-3258-08dc4a4ec0d2_2F2483_4_3994649c-720e-4d8f-85c8-fcbe28d60d79.webp?v=1797754167</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F0d217946-4670-4d73-3258-08dc4a4ec0d2_2F2483_4_9d2deaed-5620-481c-9beb-e4629d9f4f16.webp?v=1798019910</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -9620,7 +9620,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>ultra-cranberry-1000-120-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F2579c4f5-5843-4728-323b-08dc4a4ec0d2_2F3952_4_ce0b2b21-f4af-417e-9a1e-f84ea2fe81aa.webp?v=1797949194</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F2579c4f5-5843-4728-323b-08dc4a4ec0d2_2F3952_4_dbebe018-6929-484a-a17a-5e90b282b56d.webp?v=1798014757</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -10100,7 +10100,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>herbal-actives-milk-thistle-extended-release-30-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F84786855-190a-408d-3227-08dc4a4ec0d2_2F7342-01_5000x_ec0d1ffc-c67b-40b3-ae1f-95f910f6d32b.webp?v=1797751515</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F84786855-190a-408d-3227-08dc4a4ec0d2_2F7342-01_5000x_153af479-d62c-4fc3-a6eb-78e771002485.webp?v=1798019354</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -10120,7 +10120,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>iron-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fb280260d-4ce0-4c80-71a0-08dc4a6854e9_2F3410_4_559268c2-dc77-4961-9094-fd8f0e4c6dd9.webp?v=1797766763</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fb280260d-4ce0-4c80-71a0-08dc4a6854e9_2F3410_4_e6cf0ae2-be8c-4352-a15b-acbe3ab7444e.webp?v=1798023110</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -10440,7 +10440,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>source-of-life-multivitamin-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F3910f9ab-f940-4704-3304-08dc4a4ec0d2_2F3057-01_1200x_jpg_4a07ee9d-df4b-442f-b59c-352d28a4c1f0.webp?v=1797755782</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F3910f9ab-f940-4704-3304-08dc4a4ec0d2_2F3057-01_1200x_jpg_920169d7-946d-4f4a-8e06-f2716fa07dae.webp?v=1798016229</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -10500,7 +10500,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>potassium-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fcfb94855-bc9f-489e-7d85-08dc4ab14d06_2F3370_4_c9ed2261-0dfe-42f5-ba39-3587be709b3d.webp?v=1797934339</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fcfb94855-bc9f-489e-7d85-08dc4ab14d06_2F3370_4_b77cb455-cb89-4ded-8be7-50706a1e99b8.webp?v=1798019969</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -10660,7 +10660,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>niacin-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fb8f96347-1e2a-4151-722a-08dc4a6854e9_2F1850_4.webp?v=1797755704</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fb8f96347-1e2a-4151-722a-08dc4a6854e9_2F1850_4_5b0dcf1a-da79-4a76-bae1-64f95f2da36c.webp?v=1798023499</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -11040,7 +11040,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>c-biofizz-144-g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F7e6af660-30f9-44ce-4a67-08da78a4a19b_2FCBF144-1_8f6ced14-bda7-4e94-9b8f-ea1a65fa6370.webp?v=1797737745</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F7e6af660-30f9-44ce-4a67-08da78a4a19b_2FCBF144-1_d27cd432-9cdf-42bb-985c-b9102c3aaaac.webp?v=1798013262</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12040,7 +12040,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>selenium-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Febcb2e32-2794-4bb5-9028-08dafc88ac75_2FSelenium_20100_20mcg_7a9012a4-c295-428c-81b5-9fcc2af3a059.webp?v=1797868846</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Febcb2e32-2794-4bb5-9028-08dafc88ac75_2FSelenium_20100_20mcg_5041ab29-f5db-4ab3-af8a-93081da132bd.webp?v=1798025033</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12080,7 +12080,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>bioactive-collagen-500-g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F1b3e3eb7-dbe2-45b6-4e02-08dbda07b4c5_2Fbioactivecollagen_818b4b60-1437-47eb-a3ee-01c9946faa6c.webp?v=1797847602</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F1b3e3eb7-dbe2-45b6-4e02-08dbda07b4c5_2Fbioactivecollagen_62bd0161-2fa3-4c6b-8a11-bc2137fa6a6f.webp?v=1798022251</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12160,7 +12160,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>magnesium-taurate-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fe42ac63f-7f2e-4128-2fdf-08dc53693a88_2F503_4_f9fd1d08-b5a4-4767-b7ad-dd275340bb0a.webp?v=1797946005</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fe42ac63f-7f2e-4128-2fdf-08dc53693a88_2F503_4_2e9e5cac-5e72-4304-929e-da63c58a7924.webp?v=1798019084</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12380,7 +12380,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>glutathione-complex-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fe04f4717-96b8-4b9a-901e-08dafc88ac75_2FGlutathione_20Complex_106cf861-8845-4058-8939-cb496e6d3af3.webp?v=1797962556</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fe04f4717-96b8-4b9a-901e-08dafc88ac75_2FGlutathione_20Complex_ac19d98f-8488-4641-8051-51bdaf14290f.webp?v=1798029997</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12400,7 +12400,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>q10-ubiquinol-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F8ffa64c8-17a8-40ee-0716-08dc586815c6_2F182_4_7f42f7cb-bad3-49cc-8ea3-a0792f3c98a2.webp?v=1797949192</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F8ffa64c8-17a8-40ee-0716-08dc586815c6_2F182_4_aa26910f-ec0c-4aa2-a13b-f18b725e8f3f.webp?v=1798030036</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12600,7 +12600,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>lutein-rx-eye-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F16cc10e1-6638-4834-3311-08dc4a4ec0d2_2F5003_4_1c82d8d0-73c4-43d2-a14b-0dcd5c6c9866.webp?v=1797949708</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F16cc10e1-6638-4834-3311-08dc4a4ec0d2_2F5003_4.webp?v=1798016274</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12620,7 +12620,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>source-of-life-gold-multivitamin-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fbf3cf019-2cfe-4beb-850c-08dc5d23b752_2F30711-01_5000x_c32ed9b2-9078-4899-a0b9-ba404a64e68b.webp?v=1797868860</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fbf3cf019-2cfe-4beb-850c-08dc5d23b752_2F30711-01_5000x_017b3627-22c3-4177-acd9-907c6a931092.webp?v=1798026730</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12640,7 +12640,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>vitamin-k2-90-capsules-1</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fcb98be8b-ea98-4366-902c-08dafc88ac75_2FVitamin_20K2_20100_20mcg_e2443147-d46f-40ff-b64d-321e8a3cc9d8.webp?v=1797932163</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fcb98be8b-ea98-4366-902c-08dafc88ac75_2FVitamin_20K2_20100_20mcg_74527cfd-9f8f-4f93-942b-758e90aea69d.webp?v=1798018213</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12660,7 +12660,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>active-b-complex-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fd285cd85-abec-4ea0-9019-08dafc88ac75_2FActive_20B-Complex_5a0db743-14d6-4e32-afba-83dee09c801f.webp?v=1797965033</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fd285cd85-abec-4ea0-9019-08dafc88ac75_2FActive_20B-Complex_56b2d54f-edbe-421a-b4aa-f1b19667c115.webp?v=1798018212</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12680,7 +12680,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>complete-mineral-complex-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F9fcba2fb-4f9e-47f9-4b2d-08da78a4a19b_2FCMI090-1_6333f4db-d654-43ec-82eb-0d469776ea6e.webp?v=1797885017</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F9fcba2fb-4f9e-47f9-4b2d-08da78a4a19b_2FCMI090-1_fe4e803c-d625-4028-83c6-34f4f630a306.webp?v=1798025045</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12700,7 +12700,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>magnesium-glycinate-complex-120-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F211438b9-5213-4ca9-4f16-08da78a4a19b_2Fmgc120_magnesium-glycinate-complex_300cc_ipsos-badge_1_9d9584ba-b51e-4c8f-a15f-8109b9a2645b.webp?v=1797955633</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F211438b9-5213-4ca9-4f16-08da78a4a19b_2Fmgc120_magnesium-glycinate-complex_300cc_ipsos-badge_1_066bf1ca-ccde-456b-9920-e39d5ef407ce.webp?v=1798017861</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12780,7 +12780,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>floramyces-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F1c026f72-3b70-48a0-4c7c-08da78a4a19b_2FFLM060-1_eba28c61-447a-47ec-acb9-c5ade7b224ca.webp?v=1797949039</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F1c026f72-3b70-48a0-4c7c-08da78a4a19b_2FFLM060-1_e7786353-06b2-4c70-8307-053fcd0e5048.webp?v=1798017907</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12840,7 +12840,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>omega-3-vegan-80-softgels</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F45742ac6-c573-4add-50d3-08da78a4a19b_2FNS-2018303-1_e6d6a198-99a6-492c-ba8f-9568e9883557.webp?v=1797928244</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F45742ac6-c573-4add-50d3-08da78a4a19b_2FNS-2018303-1_f75635ec-01b3-4bf5-aa9f-f4e78b375d56.webp?v=1798013022</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12920,7 +12920,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>gastromend-hp-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fbe73504e-e7f0-4cae-4ccc-08da78a4a19b_2Fgastromend-ghm060-150cc_9fde4e84-32ba-499b-a514-a8552dc76a14.webp?v=1797951177</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fbe73504e-e7f0-4cae-4ccc-08da78a4a19b_2Fgastromend-ghm060-150cc_56c980da-634a-4fe8-b077-990cab8b25e8.webp?v=1798030325</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12940,7 +12940,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>omega-3-120-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F2eebc8a7-b69f-4137-50c5-08da78a4a19b_2FTotalomg3.webp?v=1797918210</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F2eebc8a7-b69f-4137-50c5-08da78a4a19b_2FTotalomg3_489619e4-f4f0-45b3-b660-a2002bfbbf30.webp?v=1798018484</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -12960,7 +12960,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>gastrocleanse-100-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F8c0d6b43-b428-488c-4ccb-08da78a4a19b_2FGastroCleanse_9851891b-cf76-4997-ace0-f77758fa077e.webp?v=1797968599</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F8c0d6b43-b428-488c-4ccb-08da78a4a19b_2FGastroCleanse_38687d74-26f5-45a2-a3b8-1f86b630db31.webp?v=1798030010</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -13060,7 +13060,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>butyren-100-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fdbeb7545-bdad-4410-4a64-08da78a4a19b_2F70220.webp?v=1797879555</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fdbeb7545-bdad-4410-4a64-08da78a4a19b_2F70220.webp?v=1798028998</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -13220,7 +13220,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>l-lysine-100-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F11081ff9-6583-4529-2dab-08dadc5bae60_2FL-Lysine_0deb21f6-31c8-475b-86d0-6b590f4e2aff.webp?v=1797955632</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F11081ff9-6583-4529-2dab-08dadc5bae60_2FL-Lysine_92edadc4-3c9c-46e2-95d6-59a5e66c4bbf.webp?v=1798028929</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -13240,7 +13240,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>adrenal-cortex-100-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F9d64c04a-5762-446d-48c8-08da78a4a19b_2F70531_AdrenalCortex_70372661-2bbe-407f-ab71-ca539f40830e.webp?v=1797943276</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F9d64c04a-5762-446d-48c8-08da78a4a19b_2F70531_AdrenalCortex_b6031b92-b471-4811-9a9c-9b80d60523a6.webp?v=1798028989</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -13280,7 +13280,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>zinc-picolinate-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F0c7d9033-a84d-4b82-5587-08da78a4a19b_2F70300_ZincPicolinate.webp?v=1797951207</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F0c7d9033-a84d-4b82-5587-08da78a4a19b_2F70300_ZincPicolinate_e83775f4-39de-402c-aa45-339db235f1ae.webp?v=1798017851</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -13380,7 +13380,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>phospholipid-colostrum-300-g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F444d36e2-82d6-4115-51c5-08da78a4a19b_2F76820_PhospholipidColostrum_9127162f-53bb-4c45-bb13-3bf574c9c54b.webp?v=1797858179</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F444d36e2-82d6-4115-51c5-08da78a4a19b_2F76820_PhospholipidColostrum_e4384970-a2f1-464d-b7e8-5bceb53de0c4.webp?v=1798017459</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -13417,10 +13417,10 @@
     <tags>vat-low</tags>
     <price>36.38</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>homocysteine-plus-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F625d75ea-a56e-4f74-4d71-08da78a4a19b_2FHomocysteine-Plus_d7882a83-6542-4e27-b14c-ae027ee9cc42.webp?v=1797855851</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F625d75ea-a56e-4f74-4d71-08da78a4a19b_2FHomocysteine-Plus_0ac23bb3-3d17-42f6-8b61-7c43ce13e85f.webp?v=1798030157</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -13440,7 +13440,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>b12-methylcobalamin-50-lozenges</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F642407ea-88c4-4c98-498d-08da78a4a19b_2FDS-76560-1_6e3127ea-b57c-4dce-940d-67959a87eeff.webp?v=1797930461</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F642407ea-88c4-4c98-498d-08da78a4a19b_2FDS-76560-1_fa033f00-99c1-4ccd-b750-52e52dfca9fa.webp?v=1798030380</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -13540,7 +13540,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>calcium-citrate-180-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F23800c83-4de8-4193-4a83-08da78a4a19b_2FDS-70230-1_61daba7a-c03a-450b-852f-07b13b94c261.webp?v=1797868858</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F23800c83-4de8-4193-4a83-08da78a4a19b_2FDS-70230-1_cef450cd-c11f-4a46-9c84-f7799ecce427.webp?v=1798016904</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -13580,7 +13580,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>aloe-200x-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F02eb8fb5-e692-4ce4-cfa5-08dbe5f612fa_2Faloe-200x-alo060-150cc_1_ac6d0992-5ce3-4ea3-9c8b-acfb71ece145.webp?v=1797859843</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F02eb8fb5-e692-4ce4-cfa5-08dbe5f612fa_2Faloe-200x-alo060-150cc_1_7b90fd07-d3b6-4cc4-96f1-8d25f4fcc40e.webp?v=1798026159</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -13640,7 +13640,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>digestzymes-180-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa11ac155-84e7-4bc9-4bcf-08da78a4a19b_2Fdig180-digestzymes-180-300cc_1_f0c19406-a73d-4b24-941f-b61077760ae6.webp?v=1797857936</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa11ac155-84e7-4bc9-4bcf-08da78a4a19b_2Fdig180-digestzymes-180-300cc_1_e0d9a9d7-1ec6-4d08-9568-b7b582024c87.webp?v=1798027132</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -13880,7 +13880,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>magnesium-citrate-180-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F0833caae-aa3e-4e88-4f23-08da78a4a19b_2F86664_MagnesiumCitrate_c304d776-b52a-4d3f-bd33-ed6bdea352f9.webp?v=1797974001</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F0833caae-aa3e-4e88-4f23-08da78a4a19b_2F86664_MagnesiumCitrate_65206b4b-49b0-464b-9677-3eb90cf3287c.webp?v=1798021862</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -13963,7 +13963,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>adk-evail-60-softgels</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F2ccd4c82-57b4-43f6-489a-08da78a4a19b_2FADK060-1_d9fd2166-b2f2-4376-abcd-0a54b6be309c.webp?v=1797945534</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F2ccd4c82-57b4-43f6-489a-08da78a4a19b_2FADK060-1_e1530af0-bfe5-40fb-982e-cc741d39cb3e.webp?v=1798011094</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -14003,7 +14003,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>hema-plex-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa789ddae-e849-4097-8c56-08dc31544102_2FHema_Plex_60s_e1bb7660-e405-4f00-904f-2cbd8053ff76.webp?v=1797872269</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa789ddae-e849-4097-8c56-08dc31544102_2FHema_Plex_60s_0d30382b-df05-4010-b056-f604454fab8b.webp?v=1798030214</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -14363,7 +14363,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>zinc-30-mg-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Faaab71b6-1caa-4b15-5c51-08dd5026cac0_2F3641-01_5000x_cd4af9f5-e039-4fb2-8969-3f09879737aa.webp?v=1797962577</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Faaab71b6-1caa-4b15-5c51-08dd5026cac0_2F3641-01_5000x_5b0411f6-9860-46f6-bb69-a52cf135af0a.webp?v=1798023723</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -14483,7 +14483,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>omni-biotic-hetox-30-x-6-g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fbb4eeba7-908f-495e-3315-08dc4a4ec0d2_2Fomni-biotic-hetox-30-sachets-a-6g-online-kaufen_c52d14b2-e7f6-4065-b020-4373ff2189eb.webp?v=1797854810</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fbb4eeba7-908f-495e-3315-08dc4a4ec0d2_2Fomni-biotic-hetox-30-sachets-a-6g-online-kaufen_51edae78-e2a8-4999-93ac-49d5b8a851fc.webp?v=1798021877</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -14523,7 +14523,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>oil-of-oregano-120-softgels</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F282e36b6-cc80-4ed9-50a9-08da78a4a19b_2FORG120_9049c1ad-e565-46fd-8856-7da1a10c2ce5.webp?v=1797836649</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F282e36b6-cc80-4ed9-50a9-08da78a4a19b_2FORG120_126a71fa-c9fe-4754-9947-4ab6630fe2bd.webp?v=1798028972</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -14563,7 +14563,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>super-selenium-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2Fd529ce96-a40e-42a1-3224-08dc4a4ec0d2_2F31_jpg_c1791d97-599f-48b4-9f59-37be8ae046c0.webp?v=1797869390</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2Fd529ce96-a40e-42a1-3224-08dc4a4ec0d2_2F31_jpg_b0ed4a10-a074-4aca-b91f-aa87cbed9b97.webp?v=1798015568</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -14723,7 +14723,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>purepaleo-vanilla-810-g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F6990690a-72a9-40dc-5250-08da78a4a19b_2Fpurepaleo_vanilla_4270d360-a28e-4829-91fe-3a87c5ca5884.webp?v=1797745530</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F6990690a-72a9-40dc-5250-08da78a4a19b_2Fpurepaleo_vanilla_03d9f9e6-b713-4c60-8d20-7aa483689869.webp?v=1798022841</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -14783,7 +14783,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>hema-plex-30-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F08fda47e-2602-416c-dd81-08dc338b6dd3_2F3760-01_5000x_6d3eb2bb-0f17-4283-8e49-bbb9cf071503.webp?v=1797963180</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F08fda47e-2602-416c-dd81-08dc338b6dd3_2F3760-01_5000x_8a3c66b2-0f3e-41cc-b7da-9c36e45df7e5.webp?v=1798021892</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -14803,7 +14803,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>activomin-120-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F6e79e2b5-b77f-4f32-7d8c-08dc4ab14d06_2FActivomin_-120Kapseln-Online-kaufen_dc1fe3d2-0d91-4b44-87d0-e24675878a94.webp?v=1797882723</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F6e79e2b5-b77f-4f32-7d8c-08dc4ab14d06_2FActivomin_-120Kapseln-Online-kaufen_3cb6103a-3bbc-4d9f-af8b-be339f894fec.webp?v=1798010252</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -14823,7 +14823,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>gi-natural-probiotic-kids-30-chewables</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F3f7def4a-8ac4-4aa2-3268-08dc4a4ec0d2_2F43908_4_1522a545-4f94-48e6-80ef-98829f601414.webp?v=1797852845</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F3f7def4a-8ac4-4aa2-3268-08dc4a4ec0d2_2F43908_4_74eefdea-4f3e-4ede-b7ba-4f6d09769fa4.webp?v=1798018706</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -14883,7 +14883,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>n-acetyl-l-cysteine-120-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fd4a00edd-0384-4a53-5021-08da78a4a19b_2FNAC120_9c2eb768-b012-42ea-a510-967d141c8df8.webp?v=1797744330</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fd4a00edd-0384-4a53-5021-08da78a4a19b_2FNAC120.webp?v=1798017909</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -14923,7 +14923,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>l-carnitine-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F0e0b3e57-9b93-4611-9021-08dafc88ac75_2FDS-151_front_7db9ca9a-8f7a-4c38-a2b6-ee86905c1eb1.webp?v=1797852898</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F0e0b3e57-9b93-4611-9021-08dafc88ac75_2FDS-151_front_a9ecfc87-4af0-4964-95ea-eb679ed75e70.webp?v=1798029694</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -14983,7 +14983,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>adrenal-rebuilder-150-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa9e82f10-0ef0-4928-5854-08dbfd6a7d33_2FAR150-WEB-500x500_11ef8baf-88a8-496a-bb31-5403c6cefe4f.webp?v=1797961197</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa9e82f10-0ef0-4928-5854-08dbfd6a7d33_2FAR150-WEB-500x500_ff018f75-5bf4-49f2-9c5c-b34dd5a9c846.webp?v=1798013663</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15003,7 +15003,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>l-glutamine-300-g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F463bf6fc-6d26-41ea-9022-08dafc88ac75_2FL-Glutamin_3c8e195a-9bc2-48aa-beb1-a914384ecf42.webp?v=1797968603</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F463bf6fc-6d26-41ea-9022-08dafc88ac75_2FL-Glutamin_a1a9885d-4405-442f-93db-bdea01eef60e.webp?v=1798021737</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15086,7 +15086,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>vitamin-d3-liquid-3-000-iu-30-ml-liquid</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F109afaf1-d9cb-429e-7d4e-08dc4ab14d06_2F265_b5ab8089-8a0a-49c4-b991-93cbe7d36915.webp?v=1797949705</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F109afaf1-d9cb-429e-7d4e-08dc4ab14d06_2F265_67853608-c416-4e0b-be8d-a7f6ae9709a2.webp?v=1798017873</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15203,10 +15203,10 @@
     <tags>vat-low</tags>
     <price>10.85</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>zinc-10-mg-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F6421bb34-a0e1-4eb9-723e-08dc4a6854e9_2F3630_4_b5276aa5-cfd3-4ab8-8652-c6b68916596c.webp?v=1797756494</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F6421bb34-a0e1-4eb9-723e-08dc4a6854e9_2F3630_4_c976e6b8-cc91-4c8c-96c5-31615782a7f6.webp?v=1798023296</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15286,7 +15286,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>source-of-life-gold-multivitamin-180-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2Fbaade481-9c6a-4f90-329e-08dc4a4ec0d2_2F30712-01_5000x_jpg_d501ced4-0973-4162-9cb9-63940c97f635.webp?v=1797942975</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2Fbaade481-9c6a-4f90-329e-08dc4a4ec0d2_2F30712-01_5000x_jpg_7ac94c77-b904-4c9e-aab2-a7893074f430.webp?v=1798030000</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15386,7 +15386,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>super-c-complex-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F8405ce3c-da6b-4cc2-71c3-08dc4a6854e9_2F2483-01_5000x_jpg_7dcbf880-1585-472a-bb03-083712895b7e.webp?v=1797962581</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F8405ce3c-da6b-4cc2-71c3-08dc4a6854e9_2F2483-01_5000x_jpg_2d661717-ed61-47e8-ba12-f11dd622b8f0.webp?v=1798022598</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15406,7 +15406,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>omega-3-vegan-100-ml-liquid</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F1f234b4e-1d66-4daf-50d2-08da78a4a19b_2FNS-2018301-1_39815281-f623-4b80-9333-8736d30a746b.webp?v=1797972918</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F1f234b4e-1d66-4daf-50d2-08da78a4a19b_2FNS-2018301-1_e77ec27e-5c9b-49bd-bfaf-61adb0b3e8fb.webp?v=1798024070</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15446,7 +15446,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>ntfactor-lipids-powder-150-g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F3acd8abf-1ce4-4035-fda8-08db3c001c1f_2FDS-68150_front_50d6e1a5-5f03-48a6-bb81-3319d73c83ff.webp?v=1797962668</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F3acd8abf-1ce4-4035-fda8-08db3c001c1f_2FDS-68150_front_0ef55703-2467-414b-8b11-5af347caf356.webp?v=1798024087</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15523,10 +15523,10 @@
     <tags>vat-low</tags>
     <price>26.11</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>animal-parade-acidophikidz-90-chewables</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F40f551c0-a4ef-42f6-723d-08dc4a6854e9_2F29969-01_5000x_3ac40d51-1725-47b9-9f8c-93341e8c6d9d.webp?v=1797753879</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F40f551c0-a4ef-42f6-723d-08dc4a6854e9_2F29969-01_5000x_202a2576-0074-4bf8-880c-72fc00a57a5b.webp?v=1798015854</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15546,7 +15546,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>super-b-50-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F4c3d81c0-170d-42b2-7d97-08dc4ab14d06_2F1320-01_5000x_jpg_02ebf5ab-236d-4ebc-9316-0dbe23d3cb81.webp?v=1797951622</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F4c3d81c0-170d-42b2-7d97-08dc4ab14d06_2F1320-01_5000x_jpg_2e7dda55-6414-47ab-8e52-bf4bccdb715d.webp?v=1798018454</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15566,7 +15566,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>chlorophyll-complex-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F453a1687-fa52-4b05-7d62-08dc4ab14d06_2F1080-01_5000x_9a39163a-43a0-4ece-8e61-391dedb24536.webp?v=1797867022</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F453a1687-fa52-4b05-7d62-08dc4ab14d06_2F1080-01_5000x_977ba93d-735b-46ee-9181-4b715e1981c0.webp?v=1798019082</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15846,7 +15846,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>super-epa-200-softgels</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F80471291-9e7b-4bb8-535d-08da78a4a19b_2F73870-3_f1980cf5-3626-4eb4-a0f8-a0c107a28c0a.webp?v=1797861155</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F80471291-9e7b-4bb8-535d-08da78a4a19b_2F73870-3_12ae5359-ccd3-404d-9990-b5e75ac3f3d2.webp?v=1798013742</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15866,7 +15866,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>slow-motion-melatonin-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F1031ef24-7134-49cd-91f8-08db293302a9_2FSlowMotionMelatonin_40bdc742-2c7b-4887-924c-53825e229a0b.webp?v=1797973490</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F1031ef24-7134-49cd-91f8-08db293302a9_2FSlowMotionMelatonin.webp?v=1798026730</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -15966,7 +15966,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>super-c-complex-180-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F169d6e7c-5962-4c4f-7240-08dc4a6854e9_2F2481-01_5000x_f294da00-cfc4-4a17-bc3c-a5b99f807c0a.webp?v=1797954582</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F169d6e7c-5962-4c4f-7240-08dc4a6854e9_2F2481-01_5000x_cabebab0-2a76-4cb4-a634-43acf8470937.webp?v=1798030382</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -16086,7 +16086,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>magnesium-200-mg-180-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F7553cf08-c454-49c3-32bb-08dc4a4ec0d2_2F3360-01_5000x_6b6d1019-906b-4c1f-9715-d7bbb0bb9a86.webp?v=1797936390</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F7553cf08-c454-49c3-32bb-08dc4a4ec0d2_2F3360-01_5000x_acb7f55b-e5af-4f4e-8f25-be50ae877985.webp?v=1798016854</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -16106,7 +16106,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>source-of-life-multivitamin-180-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F71255b9f-b136-4c2f-722e-08dc4a6854e9_2F3058-01_5000x_jpg_acc7a15d-66fb-4c4a-ad7b-6b8c6ef7af30.webp?v=1797891083</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F71255b9f-b136-4c2f-722e-08dc4a6854e9_2F3058-01_5000x_jpg_ed4dc9c9-8b43-44da-bf59-d33921b61a3d.webp?v=1798014007</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -16146,7 +16146,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>vitamin-b12-1000-mcg-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F790d2374-053f-4d43-7d44-08dc4ab14d06_2F1720-01_5000x_9cf770c2-bc2b-4d3c-85cc-e1edc5bbf307.webp?v=1797876689</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F790d2374-053f-4d43-7d44-08dc4ab14d06_2F1720-01_5000x_96a27d2b-090d-4fad-9347-36b30c9f80a7.webp?v=1798023994</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -16335,7 +16335,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>l-arginine-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F72c14eba-8f3d-4608-9020-08dafc88ac75_2FL-Arginine_c6ebbe1c-95f6-4048-a6cc-2e5161dd937f.webp?v=1797766818</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F72c14eba-8f3d-4608-9020-08dafc88ac75_2FL-Arginine_d43c256e-2c12-4e6e-8974-7f8e270e4f02.webp?v=1798021895</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -16495,7 +16495,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>vitamin-c-1000-mg-180-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F39bb9cc0-7ff4-4d26-71da-08dc4a6854e9_2F2290-01.webp?v=1797852824</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F39bb9cc0-7ff4-4d26-71da-08dc4a6854e9_2F2290-01_5cd8901b-3847-473a-84ca-cc59c4334beb.webp?v=1798022792</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -16555,7 +16555,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>herbal-adrenal-support-formula-59-ml-liquid</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fb2ad60df-1c4b-4243-5856-08dbfd6a7d33_2FHASF2-WEB-1024x1024_0cd54040-acab-467a-9f3f-475bd44d5733.webp?v=1797947495</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fb2ad60df-1c4b-4243-5856-08dbfd6a7d33_2FHASF2-WEB-1024x1024.webp?v=1798013665</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -16575,7 +16575,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>super-adrenal-stress-formula-150-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F44427a42-c549-4ef5-585a-08dbfd6a7d33_2FSASF150-WEB-1024x1024_c414e0c2-f334-453e-9945-268f655141c1.webp?v=1797947628</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F44427a42-c549-4ef5-585a-08dbfd6a7d33_2FSASF150-WEB-1024x1024.webp?v=1798013666</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -16755,7 +16755,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>vitamin-b1-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F9f164d0a-8b2d-405b-71d3-08dc4a6854e9_2F1605_4.webp?v=1797751845</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F9f164d0a-8b2d-405b-71d3-08dc4a6854e9_2F1605_4.webp?v=1798019429</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -16795,7 +16795,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>coqh-cf-ubiquinol-60-softgels</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F7fac028d-c578-4f19-4b12-08da78a4a19b_2FDS-76070-1_5eac8121-bed8-4baa-a08d-2dc2838b6103.webp?v=1797854993</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F7fac028d-c578-4f19-4b12-08da78a4a19b_2FDS-76070-1.webp?v=1798029344</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -16855,7 +16855,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>herbal-actives-resveratrol-extended-release-120-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F5529fcd9-f81d-44a6-3236-08dc4a4ec0d2_2F7371-01_5000x_jpg_79fa2607-efb5-4336-ad39-4cb89705d44f.webp?v=1797846573</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F5529fcd9-f81d-44a6-3236-08dc4a4ec0d2_2F7371-01_5000x_jpg_b441c4d8-dd5c-4772-a719-31e4941ad0db.webp?v=1798018872</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -16875,7 +16875,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>biotin-folate-30-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Ff3ac9e2a-f385-4c01-32bc-08dc4a4ec0d2_2F1792-01_5000x_ed048873-f489-4c69-afd1-88759d7ae4d5.webp?v=1797893827</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Ff3ac9e2a-f385-4c01-32bc-08dc4a4ec0d2_2F1792-01_5000x_57f61f68-77bc-48f2-805d-5b941f256bf6.webp?v=1798019654</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -16895,7 +16895,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>super-b-50-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F308c41a6-a76f-49ab-71a5-08dc4a6854e9_2F1310_1320_1330.webp?v=1797752068</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F308c41a6-a76f-49ab-71a5-08dc4a6854e9_2F1310_1320_1330_bab5a66d-0cd5-4f3f-881d-96f24add21d8.webp?v=1798015043</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -17015,7 +17015,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>animal-parade-multivitamin-assorted-180-chewables</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F51619e83-17d5-43a4-71b6-08dc4a6854e9_2F29982-01_5000x_jpg_e5091814-fcc6-4bd0-8f33-f3b95c18da89.webp?v=1797766757</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F51619e83-17d5-43a4-71b6-08dc4a6854e9_2F29982-01_5000x_jpg_def53612-21c4-461d-810f-61dca619b607.webp?v=1798019534</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -17175,7 +17175,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>omni-biotic-woman-28-x-2-g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa160d872-8ccf-4e82-331d-08dc4a4ec0d2_2Fomni-biotic-woman-28-2g_9d10a9a8-600f-4ed6-99ca-a6dc9815b59c.webp?v=1797854819</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa160d872-8ccf-4e82-331d-08dc4a4ec0d2_2Fomni-biotic-woman-28-2g_3e4dc80c-99e7-46b2-a89a-666dcf55b77d.webp?v=1798015044</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -17246,7 +17246,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>pancreas-pork-720-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F8532b5fe-9610-4abf-518a-08da78a4a19b_2F71650_PancreasPork__25282_2529_fc7e1549-0c87-4c3f-b8fd-41872ab57901.webp?v=1797855190</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F8532b5fe-9610-4abf-518a-08da78a4a19b_2F71650_PancreasPork__25282_2529.webp?v=1798010462</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -17266,7 +17266,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>herbal-actives-ginkgo-biloba-extended-release-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa00c8e7e-a5c3-42f4-7d3b-08dc4ab14d06_2F7326-01_5000x_7bd18614-ca4d-4d8d-95a3-7398ad736655.webp?v=1797754067</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa00c8e7e-a5c3-42f4-7d3b-08dc4ab14d06_2F7326-01_5000x_c3e77827-c1bb-4408-b0d5-aad5c8022705.webp?v=1798023199</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -17346,7 +17346,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>melatonin-liquid-30-ml-liquid</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F077308a1-5d72-451d-4a6e-08daabc33ba0_2FDS-169-1_4a9e1269-6a8a-4825-89b0-81ee05f5180c.webp?v=1797931229</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F077308a1-5d72-451d-4a6e-08daabc33ba0_2FDS-169-1_b13b3904-dedc-4fb4-8f75-5507791cb975.webp?v=1798021864</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -17366,7 +17366,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>mega-b-100-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Ff59c13dd-a02c-46da-7d96-08dc4ab14d06_2F1430-01_5000x_ef796a82-2219-47bb-96b5-479962f15087.webp?v=1797766746</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Ff59c13dd-a02c-46da-7d96-08dc4ab14d06_2F1430-01_5000x_84f93f43-153f-4ec9-a03f-2bcff26f031f.webp?v=1798019728</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -17586,7 +17586,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>animal-parade-multivitamin-assorted-90-chewables</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2Fe67a44ac-7a16-4844-850b-08dc5d23b752_2F29980-01_5000x_jpg_b1be7d34-da64-4e09-a61f-d3a69d73ff4b.webp?v=1797853342</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2Fe67a44ac-7a16-4844-850b-08dc5d23b752_2F29980-01_5000x_jpg_99859e75-5f18-446e-8d24-deccf71a2468.webp?v=1798014742</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -17646,7 +17646,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>copper-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F576e2e34-d740-42f8-7d60-08dc4ab14d06_2F3430-01_dd68f529-63c4-4516-a6ae-306f55c419e0.webp?v=1797934402</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F576e2e34-d740-42f8-7d60-08dc4ab14d06_2F3430-01.webp?v=1798016454</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -18047,10 +18047,10 @@
     <tags>vat-low</tags>
     <price>23.93</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>trace-mins-180-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fc1f32038-a591-4f18-7d84-08dc4ab14d06_2F3560_4_13c4b3b5-5345-4519-975a-ab1c6d549959.webp?v=1797756687</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fc1f32038-a591-4f18-7d84-08dc4ab14d06_2F3560_4.webp?v=1798021736</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -18590,7 +18590,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>lactobacillus-100-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F775526df-74fc-4eb1-4e67-08da78a4a19b_2F72780Lactobacillus_d5d38040-871e-418a-a612-c5cf8b296fe7.webp?v=1797929994</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F775526df-74fc-4eb1-4e67-08da78a4a19b_2F72780Lactobacillus_175bd44d-1f9c-42d8-901a-26e961047285.webp?v=1798028931</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -18610,7 +18610,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>magnesium-glycinate-powder-150-g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F30853bcb-4eb8-4a1d-4f1a-08da78a4a19b_2Fmcp150_render_1_5e1480bf-fc03-4cef-94db-e71efab1b54d.webp?v=1797950375</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F30853bcb-4eb8-4a1d-4f1a-08da78a4a19b_2Fmcp150_render_1_3adfaf73-dbbb-4de2-80e3-462e19bef422.webp?v=1798013264</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -18650,7 +18650,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>hibiotin-90-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fcee0bdb5-ce59-4816-4d5c-08da78a4a19b_2FDS-77090-1_25f1fe0a-4e81-40c2-8d12-5865292543a7.webp?v=1797891110</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fcee0bdb5-ce59-4816-4d5c-08da78a4a19b_2FDS-77090-1.webp?v=1798030304</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -18830,7 +18830,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>magnesium-malate-forte-120-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Feceef2ac-801c-4f0d-4f3c-08da78a4a19b_2FDS-70740-1_b6916890-aa7b-47a6-8512-f71abd7d8222.webp?v=1797855095</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Feceef2ac-801c-4f0d-4f3c-08da78a4a19b_2FDS-70740-1.webp?v=1798013735</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -18850,7 +18850,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>chewable-iron-90-chewables</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fafdc6bac-b4e8-479d-719b-08dc4a6854e9_2F3421_4_7b54a14a-1500-48e0-bc3e-bb3e5be54b92.webp?v=1797852861</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fafdc6bac-b4e8-479d-719b-08dc4a6854e9_2F3421_4_93c0e47e-0102-479e-92aa-f51b523c03df.webp?v=1798015637</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -18887,10 +18887,10 @@
     <tags>vat-low</tags>
     <price>28.29</price>
     <compare_at_price/>
-    <available>false</available>
+    <available>true</available>
     <quantity>0</quantity>
     <handle>herbal-actives-chasteberry-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fcc365e3a-7e0c-47eb-553a-08da78a4a19b_2F7144_4_59a19a68-6f26-48cc-abef-0b5ce8f14c3a.webp?v=1797852875</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fcc365e3a-7e0c-47eb-553a-08da78a4a19b_2F7144_4_d2fd698c-f88a-4598-acf9-e079c1544b54.webp?v=1798016334</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -18930,7 +18930,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>herbal-actives-ashwagandha-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fb3f724e1-cade-4c9a-325e-08dc4a4ec0d2_2F7108-01_5000x_8ebd1323-af40-4cc0-b85c-309183da5f23.webp?v=1797922247</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fb3f724e1-cade-4c9a-325e-08dc4a4ec0d2_2F7108-01_5000x_09c3ed0b-807d-4ed3-9763-1306b69224a6.webp?v=1798015237</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -19010,7 +19010,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>nac-n-acetyl-l-cysteine-120-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F42c25628-e0a4-4fa9-ac07-08dcd88f6841_2F71370_NAC.webp?v=1797855155</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F42c25628-e0a4-4fa9-ac07-08dcd88f6841_2F71370_NAC_982a2f78-004c-4887-8da5-90267e0cf6c4.webp?v=1798009766</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -19230,7 +19230,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>immune-vitamin-c-100-chewables</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fe1f32c92-2334-4c88-3326-08dc4a4ec0d2_2F41006_4_c65d4e9e-5b75-469b-ae3a-ec50e5752514.webp?v=1797868994</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fe1f32c92-2334-4c88-3326-08dc4a4ec0d2_2F41006_4_a23221cd-ea8d-46e4-87a0-3b1feab4a28a.webp?v=1798013795</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -19250,7 +19250,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>ultra-bromelain-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F48113719-99d9-4858-3247-08dc4a4ec0d2_2F4406_4_36799bbb-2d21-4477-bd46-238df5246b8c.webp?v=1797869050</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F48113719-99d9-4858-3247-08dc4a4ec0d2_2F4406_4_41e61834-0514-4c1a-977a-e7b01c689e0e.webp?v=1798018844</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -19267,10 +19267,10 @@
     <tags>vat-low</tags>
     <price>36.78</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <quantity>0</quantity>
     <handle>pancreas-pork-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F40a022e7-347c-4014-5189-08da78a4a19b_2F71640_Pancreas_Pork-Product_Shot__25281_2529.webp?v=1797858025</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F40a022e7-347c-4014-5189-08da78a4a19b_2F71640_Pancreas_Pork-Product_Shot__25281_2529_9e2539e3-557e-4550-932a-d7d1770883d6.webp?v=1798010464</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -19410,7 +19410,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>choline-inositol-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F4e3d41a0-a247-422c-32ac-08dc4a4ec0d2_2F2134_4.webp?v=1797766810</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F4e3d41a0-a247-422c-32ac-08dc4a4ec0d2_2F2134_4_a8a7fae9-5dd4-4515-b75c-9f6df07d538b.webp?v=1798018647</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -19450,7 +19450,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>herbal-actives-boswellin-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F20899865-10e6-4fd7-32a8-08dc4a4ec0d2_2F7124-01_5000x_7e390485-eaf7-4571-b6ea-760b509e4713.webp?v=1797952766</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F20899865-10e6-4fd7-32a8-08dc4a4ec0d2_2F7124-01_5000x_2bfd890b-8e88-4a2b-abf2-6890b9f1235e.webp?v=1798014967</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -19470,7 +19470,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>herbal-actives-hawthorne-extended-release-30-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F5ed2e0dc-52c1-4252-720b-08dc4a6854e9_2F7330-01_5000x_abb204ba-3f38-4849-ab8a-d03559e9f059.webp?v=1797852838</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F5ed2e0dc-52c1-4252-720b-08dc4a6854e9_2F7330-01_5000x_3a2fe7cf-82d6-4e6e-9865-94c2d2289309.webp?v=1798023860</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -19510,7 +19510,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>source-of-life-women-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F3d93b4ec-c2f0-41bb-7213-08dc4a6854e9_2F3095-01_5000x_d10f15c4-ee81-443f-b3e8-8f77018f8729.webp?v=1797754747</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F3d93b4ec-c2f0-41bb-7213-08dc4a6854e9_2F3095-01_5000x_5933487e-6651-4cdf-ae5d-b161ece71186.webp?v=1798016019</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -19550,7 +19550,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>lecithin-granules-340-g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fcfcbd5b5-a101-42d5-32af-08dc4a4ec0d2_2F4210_4_7e1f40a8-d8a9-49b2-acd2-952a8097f128.webp?v=1797933419</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fcfcbd5b5-a101-42d5-32af-08dc4a4ec0d2_2F4210_4_f2e6c3b2-f30c-46d5-87cd-a75036d57c22.webp?v=1798013584</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -19570,7 +19570,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>vitamin-c-with-rose-hips-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F0ff8a787-6d5f-4eda-722b-08dc4a6854e9_2F2331_4_c847df6b-01cb-47c3-9f39-0fe40c464452.webp?v=1797753752</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F0ff8a787-6d5f-4eda-722b-08dc4a6854e9_2F2331_4_e279d6b8-9e84-4b08-8b39-0b7d1181feec.webp?v=1798018512</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -19650,7 +19650,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>b-supreme-120-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fe88b7504-dd86-4e42-497d-08da78a4a19b_2FBSP120-1_b8f22886-0210-40b4-9c86-66f197340403.webp?v=1797924760</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fe88b7504-dd86-4e42-497d-08da78a4a19b_2FBSP120-1_9bba58ce-37e9-4454-8b87-5cafd9c51a9f.webp?v=1798013266</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -20130,7 +20130,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>lovites-vitamin-c-90-chewables</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F576dcb86-3ae9-4ca3-3234-08dc4a4ec0d2_2F2447_4_cc27eedc-23ca-40da-99b7-ae7f210a197b.webp?v=1797954581</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F576dcb86-3ae9-4ca3-3234-08dc4a4ec0d2_2F2447_4_0240fa9f-b921-4bcd-91b3-ef019f25db81.webp?v=1798014817</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -20170,7 +20170,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>gi-natural-probiotic-men-30-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Ffe3aa365-eec4-4acb-71ab-08dc4a6854e9_2F43904_4_5c3a9016-b153-460b-90dc-5797af1d560d.webp?v=1797754315</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Ffe3aa365-eec4-4acb-71ab-08dc4a6854e9_2F43904_4_7c2c3601-66f0-4a9b-89f7-ef4c6ad416d0.webp?v=1798015974</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -20230,7 +20230,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>niacinamide-500-mg-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F96796ee1-d297-4192-3288-08dc4a4ec0d2_2F1890-01_5000x_2f564a59-cce1-4865-b513-87b51c75b533.webp?v=1797754850</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F96796ee1-d297-4192-3288-08dc4a4ec0d2_2F1890-01_5000x_e52b62a7-f84e-4653-b694-544dd63803b9.webp?v=1798015358</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -20250,7 +20250,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>herbal-actives-red-yeast-rice-120-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F04f98352-171b-4a63-720a-08dc4a6854e9_2F72461-01_600x_708247b2-c096-4ead-8e74-dd100446acbb.webp?v=1797933133</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F04f98352-171b-4a63-720a-08dc4a6854e9_2F72461-01_600x_24039edf-8959-4e5f-96bf-ad702963b4b6.webp?v=1798013746</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -20554,7 +20554,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>commando-2000-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2Fca3ce532-47c2-492f-3257-08dc4a4ec0d2_2F4966-01_5000x_jpg_39830904-c54c-4092-8d77-6d3b3661ae4c.webp?v=1797858750</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2Fca3ce532-47c2-492f-3257-08dc4a4ec0d2_2F4966-01_5000x_jpg_d050793f-d870-446f-9162-817eecae62e8.webp?v=1798022680</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -20574,7 +20574,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>phosphatidylserine-dmae-complex-60-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa18f6219-2f74-4d45-7232-08dc4a6854e9_2F5180-01_5000x_a62d1531-16e9-416e-bbc7-5959fcde02fa.webp?v=1797753062</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fa18f6219-2f74-4d45-7232-08dc4a6854e9_2F5180-01_5000x_04b12935-d846-40bb-8bbd-49481a25a826.webp?v=1798016169</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -20594,7 +20594,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>mega-stress-complex-90-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F8f5f1a5f-d955-46c1-3242-08dc4a4ec0d2_2F1261-01_5000x_jpg_d237eaf8-75d6-4127-9904-1017cfc6da86.webp?v=1797928239</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium_blob_core_windows_net_2Fproduction_2Fproduct-images_2F8f5f1a5f-d955-46c1-3242-08dc4a4ec0d2_2F1261-01_5000x_jpg_61140a02-ce59-4c35-a878-ccde282255bb.webp?v=1798016064</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -20634,7 +20634,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>vitamin-c-with-rose-hips-60-tablets</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F9610bfa4-3e07-4747-7d61-08dc4ab14d06_2F2300_4_883955da-9bf8-4494-8083-491c0986fcf3.webp?v=1797752891</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F9610bfa4-3e07-4747-7d61-08dc4ab14d06_2F2300_4_106d616e-9323-4489-b351-ec144eb97f93.webp?v=1798023934</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -20694,7 +20694,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>orange-juice-vitamin-c-1000-mg-60-chewables</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F4ca45c59-160b-4743-3248-08dc4a4ec0d2_2F2468-01_5000x_896f7df9-579a-4e34-a9e8-aea9caa7e9b2.webp?v=1797952838</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F4ca45c59-160b-4743-3248-08dc4a4ec0d2_2F2468-01_5000x_5e5ec7d5-1f02-4ae6-a79d-977815560224.webp?v=1798027959</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -20794,7 +20794,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>essential-biotic-saccharomyces-boulardii-120-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fac5f7ba8-a4ce-4e58-52e5-08da78a4a19b_2Fsac-b-120_1_1f75f8f3-a64f-4162-aace-66a5560c33b1.webp?v=1797817642</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2Fac5f7ba8-a4ce-4e58-52e5-08da78a4a19b_2Fsac-b-120_1_839fe23a-e6da-4e27-959a-606116247f0a.webp?v=1798011097</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -20954,7 +20954,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>hi-po-emulsi-a-30-ml-liquid</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F09b86527-8e65-4fdd-6d89-08ddce9d5d2b_2Fhipoea_hi-po-emulsi-a_1oz_amber-dropper.webp?v=1797935766</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F09b86527-8e65-4fdd-6d89-08ddce9d5d2b_2Fhipoea_hi-po-emulsi-a_1oz_amber-dropper_dbf7def2-96c3-48a7-a1ca-2e0858393f48.webp?v=1798019007</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -21074,7 +21074,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>purepaleo-unflavored-810-g-powder</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F5189d34d-4f4a-44d7-524f-08da78a4a19b_2FPPPUNF-1_3b8adba0-dde7-45b9-ae1d-2f69ed2c4437.webp?v=1797963983</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F5189d34d-4f4a-44d7-524f-08da78a4a19b_2FPPPUNF-1_b30540bf-e277-4d26-9535-df37786b7fdd.webp?v=1798022831</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
@@ -21114,7 +21114,7 @@
     <available>true</available>
     <quantity>0</quantity>
     <handle>l-tyrosine-500-mg-100-capsules</handle>
-    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F29152db1-0ce4-4f0a-4e55-08da78a4a19b_2F70630_L-Tyrosine_f5926fb1-9bab-40b9-a362-9c3bb2c2bdc1.webp?v=1797851276</image>
+    <image>https://cdn.shopify.com/s/files/1/1001/4156/4243/files/https_3A_2F_2Fprodwelldium.blob.core.windows.net_2Fproduction_2Fproduct-images_2F29152db1-0ce4-4f0a-4e55-08da78a4a19b_2F70630_L-Tyrosine_a1ce8604-5687-413d-8d53-1dc3c736e21b.webp?v=1798021889</image>
     <variant_title>Default</variant_title>
     <option1>Default</option1>
     <option2/>
